@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="sty.css">
+</head>
+<body class="dark">
+
+<div class="theme-icon" onclick="toggleTheme()">
+    <span id="themeSymbol">◐</span>
+</div>
+
+<div class="calculator">
+    <input type="text" id="display" value="0" readonly>
+    <div class="buttons">
+        <button class="top" onclick="clearDisplay()">AC</button>
+        <button class="top" onclick="deleteLast()">←</button>
+        <button class="top" onclick="appendValue('%')">%</button>
+        <button class="operator" onclick="appendValue('/')">÷</button>
+        <button class="num" onclick="appendValue('7')">7</button>
+        <button class="num" onclick="appendValue('8')">8</button>
+        <button class="num" onclick="appendValue('9')">9</button>
+        <button class="operator" onclick="appendValue('*')">×</button>
+        <button class="num" onclick="appendValue('4')">4</button>
+        <button class="num" onclick="appendValue('5')">5</button>
+        <button class="num" onclick="appendValue('6')">6</button>
+        <button class="operator" onclick="appendValue('-')">−</button>
+        <button class="num" onclick="appendValue('1')">1</button>
+        <button class="num" onclick="appendValue('2')">2</button>
+        <button class="num" onclick="appendValue('3')">3</button>
+        <button class="operator" onclick="appendValue('+')">+</button>
+        <button class="num" onclick="appendValue('0')">0</button>
+        <button class="num" onclick="appendValue('00')">00</button>
+        <button class="num" onclick="appendValue('.')">.</button>
+        <button class="equal" onclick="calculate()">=</button>
+    </div>
+</div>
+
+<script src="javscr.js"></script>
+</body>
+</html>
